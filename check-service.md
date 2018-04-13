@@ -31,4 +31,10 @@
   },
   "tagline" : "You Know, for Search"
 }
+
+
+[root@promgen14 config]# curl http://10.16.1.101:9200/_cat/indices?v
+health status index                       uuid                   pri rep docs.count docs.deleted store.size pri.store.size
+yellow open   metricbeat-6.2.3-2018.04.14 -EsVtR2KQEy_Yt2Xz_U5yA   1   1      17309            0     10.5mb         10.5mb
+
 ```
