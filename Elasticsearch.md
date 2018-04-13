@@ -11,6 +11,8 @@ https://www.cqmaple.com/201712/max-virtual-memory-areas-vm-max_map_count-65530-i
 ```
 
 https://www.jianshu.com/p/4c6f9361565b
+
+[ES安裝問題](https://www.jianshu.com/p/4c6f9361565b)
 ``` shell
 [1]: max file descriptors [4096] for elasticsearch process is too low, increase to at least [65536]
 ``` shell
